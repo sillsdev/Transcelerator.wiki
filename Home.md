@@ -4,4 +4,4 @@ Transcelerator facilitates translation of comprehension checking questions in or
 
 ## Contents
 
-* [Status](/paratext/transcelerator/wiki/Status) syntax.
+* [Status](/paratext/transcelerator/wiki/Status).
