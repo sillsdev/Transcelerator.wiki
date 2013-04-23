@@ -1,3 +1,3 @@
-Transcelerator has a reasonable set of features, but might not yet be ready for extensive use.
+Transcelerator was first released as an experimental feature in the BTE edition of [SIL Fieldworks 7.2.2](http://fieldworks.sil.org/te/transcelerator/). Since development of Translation Editor has been discontinued, all on-going development of Transcelerator is being done as a plugin for [Paratext](http://paratext.org/).
 
-If you wish to test Transcelerator and provide feedback to direct its future development, please download and follow these instructions, as well as FieldWorks 7.2.2 or later.
+The plugin architecture will be released in Paratext 7.4, which should be officially released in 2013. A official release of Transcelerator 1.0 will probably be available around the same time.
