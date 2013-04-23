@@ -8,3 +8,4 @@ Transcelerator facilitates translation of comprehension checking questions in or
 * [How it Works](/paratext/transcelerator/wiki/How%20it%20Works)
 * [Feature Summary](/paratext/transcelerator/wiki/Features)
 * [Status](/paratext/transcelerator/wiki/Status)
+* [Acknowlegements](/paratext/transcelerator/wiki/Acknowlegements)
