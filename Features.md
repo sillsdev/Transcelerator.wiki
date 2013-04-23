@@ -4,3 +4,4 @@
 * Rules to improve the initial reliability of the translation of repeated phrases that make up parts of questions.
 * Rules to help in the automatic selection of the best rendering of key terms which have multiple renderings in the target language.
 * Generation of (printable) HTML checking script by retrieving Scripture portions from Paratext and interleaving them with the relevant questions.
+* Ability to customize (add, edit, delete) list of questions
