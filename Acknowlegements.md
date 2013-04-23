@@ -4,7 +4,7 @@ Thanks to [Karl Rascher](http://www.realhopemissions.org/apps/photos/photo?photo
 
 Some icons were downloaded from [www.iconfinder.com](http://www.iconfinder.com) and are covered by their respective licenses. 
 
-The Add icon was developed by Yusuke Kamiyamane and is covered by this [Creative Commons License] (http://creativecommons.org/licenses/by/3.0/)
+The Add icon was developed by Yusuke Kamiyamane and is covered by this [Creative Commons License](http://creativecommons.org/licenses/by/3.0/)
 
 The Copy icon was developed by Momenticons and is covered by this [Creative Commons License]( http://creativecommons.org/licenses/by/3.0/)
 
