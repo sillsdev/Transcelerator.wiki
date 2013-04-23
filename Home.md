@@ -7,6 +7,7 @@ Transcelerator presents a translator with a list of comprehension questions in E
 
 ## Contents
 
+* [Why Use Transcelerator?](/paratext/transcelerator/wiki/Why%20Use%20Transcelerator)
 * [How it Works](/paratext/transcelerator/wiki/How%20it%20Works)
 * [Feature Summary](/paratext/transcelerator/wiki/Features)
 * [Status](/paratext/transcelerator/wiki/Status)
