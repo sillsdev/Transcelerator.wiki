@@ -1,5 +1,5 @@
 The first official release of the plugin architecture is part of [Paratext 7.4](http://paratext.org/), which is now available for download. If you do not have automatic updates enabled in Paratext, you will need to manually [download an update](http://paratext.org/download/pt/updates/74) in order to use the Transcelerator plugin, since the current beta version of Transcelerator requires Paratext version 7.4.100.19 or later.
 
-An release candidate for Transcelerator 1.0 will probably be available fall 2013.
+Questions for all the Old Testament books have now been added (though not as thorough as the questions for Genesis and the New Testament and not written explicitly for the purpose of comprehension checking.) A release candidate for Transcelerator 1.0 will probably be available any day.
 
 *Historical note:* Transcelerator was first released as an experimental feature in the BTE edition of [SIL Fieldworks 7.2.2](http://fieldworks.sil.org/te/transcelerator/). Since development of Translation Editor has been discontinued, all on-going development of Transcelerator is being done as a plugin for [Paratext](http://paratext.org/).
