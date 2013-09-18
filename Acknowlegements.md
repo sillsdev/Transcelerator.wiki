@@ -16,7 +16,7 @@ Thanks to [www.iconfinder.com](http://www.iconfinder.com) for the following icon
 
 The Up and Down Arrow icons were developed by Double-J Design (downloaded from [iconarchive.com](http://www.iconarchive.com/)) and are covered by this Creative Commons License: [creativecommons.org/licenses/by/3.0/](http://creativecommons.org/licenses/by/3.0/).
 
-The Delete icon icon was downloaded from [easyicon.net](http://www.easyicon.net) and was developed by Creative Freedom ([www.creativefreedom.co.uk/free-icons/free-icons-funktional](http://www.creativefreedom.co.uk/free-icons/free-icons-funktional). It is covered by the Creative Commons Attribution 3.0 Unported License: [creativecommons.org/licenses/by/3.0/deed.en_GB](http://creativecommons.org/licenses/by/3.0/deed.en_GB).
+The Delete icon icon was downloaded from [easyicon.net](http://www.easyicon.net) and was developed by Creative Freedom ([www.creativefreedom.co.uk/free-icons/free-icons-funktional](http://www.creativefreedom.co.uk/free-icons/free-icons-funktional)). It is covered by the Creative Commons Attribution 3.0 Unported License: [creativecommons.org/licenses/by/3.0/deed.en_GB](http://creativecommons.org/licenses/by/3.0/deed.en_GB).
 
 Questions for most of the Old Testament (excluding Genesis) were produced and made available with no licensing restrictions by the generosity of Arlo E. Moehlenpah of [www.doinggood.org ](http://www.doinggood.org).
 
