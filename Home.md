@@ -9,3 +9,4 @@ Transcelerator facilitates translation of comprehension checking questions in or
 * [Feature Summary](/paratext/transcelerator/wiki/Features)
 * [Status](/paratext/transcelerator/wiki/Status)
 * [Acknowlegements](/paratext/transcelerator/wiki/Acknowlegements)
+* [License](/paratext/transcelerator/wiki/License)
