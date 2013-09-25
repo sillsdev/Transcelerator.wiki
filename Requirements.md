@@ -1,0 +1,5 @@
+Transcelerator requires [Paratext 7.4](http://paratext.org/) version 7.4.100.19 or later. If you do not have automatic updates enabled in Paratext, you can manually [download an update](http://paratext.org/download/pt/updates/74) for Paratext if necessary.
+
+The *installer* for Transcelerator requires administrator rights. Once it is installed, any authorized Paratext user can use it.
+
+Transcelerator has minimal disk space requirements. The installed size is less than 15 MB. The size of data will vary by project, but if all factory-supplied questions are translated for the whole Bible, it's unlikely to take more than a few MB. Likewise, the memory (RAM) requirements for Transcelerator will vary by project, but will probably not exceed a few hundred MB. Transcelerator is fairly processor-intensive, so if you have a slower machine, expect it to be a little sluggish, especially during start-up.
