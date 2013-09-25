@@ -7,7 +7,7 @@ Transcelerator is a Paratext plugin that facilitates translation of comprehensio
 * [Why Use Transcelerator?](/paratext/transcelerator/wiki/Why%20Use%20Transcelerator)
 * [How it Works](/paratext/transcelerator/wiki/How%20it%20Works)
 * [Feature Summary](/paratext/transcelerator/wiki/Features)
-* [Status](/paratext/transcelerator/wiki/Requirements)
+* [Requirements](/paratext/transcelerator/wiki/Requirements)
 * [Status](/paratext/transcelerator/wiki/Status)
 * [Acknowlegements](/paratext/transcelerator/wiki/Acknowlegements)
 * [License](/paratext/transcelerator/wiki/License)
