@@ -14,7 +14,7 @@ Thanks to [www.iconfinder.com](http://www.iconfinder.com) for the following icon
 * The Copy icon was developed by Momenticons and is covered by this [Creative Commons License]( http://creativecommons.org/licenses/by/3.0/)
 * The Find icon was developed by Liam McKay and is free for commercial use: [www.woothemes.com/2009/09/woofunction-178-amazing-web-design-icons/](http://www.woothemes.com/2009/09/woofunction-178-amazing-web-design-icons/)
 
-The Up and Down Arrow icons were developed by Double-J Design (downloaded from [iconarchive.com](http://www.iconarchive.com/)) and are covered by this Creative Commons License: [creativecommons.org/licenses/by/3.0/](http://creativecommons.org/licenses/by/3.0/).
+The Up, Down, Right and Left Arrow icons were developed by Double-J Design (downloaded from [iconarchive.com](http://www.iconarchive.com/)) and are covered by this Creative Commons License: [creativecommons.org/licenses/by/3.0/](http://creativecommons.org/licenses/by/3.0/).
 
 The Delete icon icon was downloaded from [easyicon.net](http://www.easyicon.net) and was developed by Creative Freedom ([www.creativefreedom.co.uk/free-icons/free-icons-funktional](http://www.creativefreedom.co.uk/free-icons/free-icons-funktional)). It is covered by the Creative Commons Attribution 3.0 Unported License: [creativecommons.org/licenses/by/3.0/deed.en_GB](http://creativecommons.org/licenses/by/3.0/deed.en_GB).
 
