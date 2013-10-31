@@ -10,7 +10,7 @@ Thanks to [Karl Rascher](http://www.realhopemissions.org/apps/photos/photo?photo
 
 Thanks to [www.iconfinder.com](http://www.iconfinder.com) for the following icons: 
 
-* The Add icon was developed by Yusuke Kamiyamane and is covered by this [Creative Commons License](http://creativecommons.org/licenses/by/3.0/)
+* The Add icon ![Add icon](https://bitbucket.org/paratext/transcelerator/raw/576ce94de529d046f466d789a64e0992faa7cdca/Transcelerator/Properties/1321382935_plus.png) was developed by Yusuke Kamiyamane and is covered by this [Creative Commons License](http://creativecommons.org/licenses/by/3.0/)
 * The Copy icon was developed by Momenticons and is covered by this [Creative Commons License]( http://creativecommons.org/licenses/by/3.0/)
 * The Find icon was developed by Liam McKay and is free for commercial use: [www.woothemes.com/2009/09/woofunction-178-amazing-web-design-icons/](http://www.woothemes.com/2009/09/woofunction-178-amazing-web-design-icons/)
 
