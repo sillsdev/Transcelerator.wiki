@@ -1,4 +1,4 @@
-Under development by Tom Bogle. Please send feedback or questions to [tom_bogle@sil.org](mailto:tom_bogle@sil.org).
+Under development by Tom Bogle. Please send feedback or questions to [Transcelerator_feedback@sil.org](mailto:tom_bogle@sil.org).
 
 Huge thanks to Mark Penny for being the impetus behind and champion for Transcelerator, and for committing his team (especially Durnath) to be guinea pigs!
 
