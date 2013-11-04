@@ -18,4 +18,4 @@ You will probably not find Transcelerator useful if:
 
 * You want to check Deuterocanonical books or other non-Scripture material.
 
-* You do not have sufficient English proficiency (note: Work is underway to translate the questions into Spanish. If you would like to contribute toward work in other languages, please send an e-mail to [Transcelerator_feedback@sil.org](mailto:Transcelerator_feedback@sil.org).
+* You do not have sufficient English proficiency. (note: Work is underway to translate the questions into Spanish. If you would like to contribute toward work in other languages, please send an e-mail to [Transcelerator_feedback@sil.org](mailto:Transcelerator_feedback@sil.org).)
