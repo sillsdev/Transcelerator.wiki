@@ -3,7 +3,7 @@ Translator Mark Penny developed the idea behind the Transcelerator software to s
 # Who should use Transcelerator? #
 Transcelerator should be used by any Bible translation team that:
 
-* Uses or wants to use the existing list of comprehension checking questions (primarily from [Translator's Workplace](http://wiki.lingtransoft.info/tutorials/translators_workplace)) as a basis for preparing checking questions. (If you have a different set of questions, in English, that you would like to use instead, it might be possible. Please contact [Transcelerator_feedback@sil.org](mailto:Transcelerator_feedback@sil.org) to request special help with that.)
+* Uses or wants to use the existing list of comprehension checking questions (primarily from [Translator's Workplace](http://wiki.lingtransoft.info/tutorials/translators_workplace)) as a basis for preparing checking questions. (If you have a different set of questions that you would like to use instead, it might be possible. Please contact [Transcelerator_feedback@sil.org](mailto:Transcelerator_feedback@sil.org) to request special help with that.)
 
 * Uses Paratext to draft the translation
 
@@ -15,6 +15,8 @@ Transcelerator should be used by any Bible translation team that:
 You will probably not find Transcelerator useful if:
 
 * You are not using Paratext.
+
+* You already have a good checking process in place that consists of writing custom checking questions from scratch directly in the vernacular.
 
 * You want to check Deuterocanonical books or other non-Scripture material.
 
