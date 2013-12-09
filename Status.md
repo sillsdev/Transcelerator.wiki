@@ -1,4 +1,4 @@
-Release candidate for Transcelerator 1.0 is now available for download!
+Transcelerator 1.1 is now available for download!
 
 Transcelerator now includes questions for all the Old Testament books. Though they are not as thorough as the questions for Genesis and the New Testament and were not written explicitly for the purpose of comprehension checking, they may serve as a helpful starting place. We would welcome any contributions of additional questions.
 
