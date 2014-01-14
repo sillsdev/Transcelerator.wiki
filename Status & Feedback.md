@@ -4,6 +4,6 @@ Transcelerator 1.1 is now available for download!
 
 Transcelerator now includes questions for all the Old Testament books. Though they are not as thorough as the questions for Genesis and the New Testament and were not written explicitly for the purpose of comprehension checking, they may serve as a helpful starting place. We would welcome any contributions of additional questions.
 
-*Feedback:* Have an idea about how to make Transcelerator better? Post your idea on [User Voice](http://software.sil.org/transcelerator/)!
+*Feedback:* Have an idea about how to make Transcelerator better? Post your idea on [User Voice](http://transcelerator.uservoice.com)!
 
 *Historical note:* Transcelerator was first released as an experimental feature in the BTE edition of [SIL Fieldworks 7.2.2](http://fieldworks.sil.org/te/transcelerator/). Since development of Translation Editor has been discontinued, all on-going development of Transcelerator is being done as a plugin for [Paratext](http://paratext.org/).
