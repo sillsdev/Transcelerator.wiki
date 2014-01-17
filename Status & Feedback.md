@@ -1,6 +1,6 @@
 Transcelerator 1.1 is now available for download!
 
-**Important note:** If your Paratext project uses a Keyman keyboard, Transcelerator will not work correctly. If you run into this problem, check back periodically to see if we've solved this problem.
+Transcelerator will now work correctly with Keyman. If you use Keyman and have run into problems with keyboard switching, please download the current version to solve this problem.
 
 Transcelerator now includes questions for all the Old Testament books. Though they are not as thorough as the questions for Genesis and the New Testament and were not written explicitly for the purpose of comprehension checking, they may serve as a helpful starting place. We would welcome any contributions of additional questions.
 
