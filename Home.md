@@ -8,6 +8,7 @@ Transcelerator is a [Paratext plugin](https://bitbucket.org/paratext/paratext-de
 
 * [Why Use Transcelerator?](/paratext/transcelerator/wiki/Why%20Use%20Transcelerator)
 * [How it Works](/paratext/transcelerator/wiki/How%20it%20Works)
+* [Getting Started](/paratext/transcelerator/wiki/Getting%20Started)
 * [Feature Summary](/paratext/transcelerator/wiki/Features)
 * [Requirements](/paratext/transcelerator/wiki/Requirements)
 * [Status & Feedback](/paratext/transcelerator/wiki/Status & Feedback)
