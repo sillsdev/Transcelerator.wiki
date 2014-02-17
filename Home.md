@@ -13,4 +13,5 @@ Transcelerator is a [Paratext plugin](https://bitbucket.org/paratext/paratext-de
 * [Requirements](/paratext/transcelerator/wiki/Requirements)
 * [Status & Feedback](/paratext/transcelerator/wiki/Status & Feedback)
 * [Acknowlegements](/paratext/transcelerator/wiki/Acknowlegements)
+* [Objections & Caveats](/paratext/transcelerator/wiki/Objections & Caveats)
 * [License](/paratext/transcelerator/wiki/License)
