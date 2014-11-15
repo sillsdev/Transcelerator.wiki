@@ -1,6 +1,6 @@
 # What is Transcelerator?
 
-**[Download Latest Version](https://bitbucket.org/paratext/transcelerator/downloads/TransceleratorInstaller.1.1.5175.msi)**
+**[Download Latest Version](https://bitbucket.org/paratext/transcelerator/downloads/TransceleratorInstaller.1.1.5430.msi)**
 
 Transcelerator is a [Paratext plugin](https://bitbucket.org/paratext/paratext-demo-plugins/wiki/Home) that facilitates translation of comprehension checking questions in order to prepare to test the quality and clarity of the vernacular Scripture translation. It helps to semi-automate the process of translating the questions by taking advantage of the previous work done in assigning vernacular equivalents for biblical terms (especially proper names). It then makes it possible to generate a configurable script that can be printed in order to conduct a comprehension check.
 
