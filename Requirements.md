@@ -1,6 +1,6 @@
 Paratext’s plugin architecture currently only works on Microsoft Windows and thus far Transcelerator has only been developed for Windows.
 
-Transcelerator 1.1.5430 requires [Paratext 7.5](http://paratext.org/) or later (older versions can be used with 7.4). If you do not have automatic updates enabled in Paratext, you can manually [download an update](http://paratext.org/download/pt/updates/75) for Paratext if necessary.
+Transcelerator 1.1.5430 requires [Paratext 7.5.100.0](http://paratext.org/) or later (older versions can be used with 7.4). If you do not have automatic updates enabled in Paratext, you can manually [download an update](http://paratext.org/download/pt/updates/75) for Paratext if necessary. (Current version of installer mistakenly checks for the incorrect version of Paratext, so it might allow Transcelerator to be installed with a version of Paratext 7.4 with which it is not compatible. This will be corrected soon.)
 
 The *installer* for Transcelerator requires administrator rights. Once it is installed, any authorized Paratext user can use it.
 
