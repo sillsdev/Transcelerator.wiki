@@ -1,6 +1,6 @@
 # What is Transcelerator?
 
-Visit the **[Transcelerator website](http://software.sil.org/transcelerator/).
+**Visit the [Transcelerator website](http://software.sil.org/transcelerator/).**
 
 **[Download Latest Version](http://software.sil.org/transcelerator/download/)**
 
