@@ -8,7 +8,7 @@ Transcelerator is a [Paratext plugin](https://bitbucket.org/paratext/paratext-de
 
 Watch a [video](http://www.youtube.com/watch?v=4U-Nxem7WMg) introducing Transcelerator and explaining a few of its key features.
 
-![Transcelerator Screenshot - Spanish](TxlScreenShot.png)
+![Transcelerator Screenshot - Spanish](TXL%20Screenshot.png)
 
 ## Contents
 
