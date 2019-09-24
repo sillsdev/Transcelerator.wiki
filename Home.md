@@ -8,17 +8,17 @@ Transcelerator is a [Paratext plugin](https://bitbucket.org/paratext/paratext-de
 
 Watch a [video](http://www.youtube.com/watch?v=4U-Nxem7WMg) introducing Transcelerator and explaining a few of its key features.
 
-![Transcelerator Screenshot - Spanish](TXL%20Screenshot.png)
+![Transcelerator Screenshot - Spanish](https://github.com/sillsdev/Transcelerator/wiki/TXL%20Screenshot.png)
 
 ## Contents
 
-* [Why Use Transcelerator?](Why%20Use%20Transcelerator)
-* [How it Works](How%20it%20Works)
-* [Getting Started](Getting%20Started)
-* [Feature Summary](Features)
-* [Requirements](Requirements)
-* [Status & Feedback](Status & Feedback)
-* [Acknowledgements](Acknowledgements)
-* [Objections & Caveats](Objections & Caveats)
-* [Contribute](Contribute)
-* [License](License)
+* [Why Use Transcelerator?](https://github.com/sillsdev/Transcelerator/wiki/Why%20Use%20Transcelerator)
+* [How it Works](https://github.com/sillsdev/Transcelerator/wiki/How%20it%20Works)
+* [Getting Started](https://github.com/sillsdev/Transcelerator/wiki/Getting%20Started)
+* [Feature Summary](https://github.com/sillsdev/Transcelerator/wiki/Features)
+* [Requirements](https://github.com/sillsdev/Transcelerator/wiki/Requirements)
+* [Status & Feedback](https://github.com/sillsdev/Transcelerator/wiki/Status-&-Feedback)
+* [Acknowledgements](https://github.com/sillsdev/Transcelerator/wiki/Acknowledgements)
+* [Objections & Caveats](https://github.com/sillsdev/Transcelerator/wiki/Objections-&-Caveats)
+* [Contribute](https://github.com/sillsdev/Transcelerator/wiki/Contribute)
+* [License](https://github.com/sillsdev/Transcelerator/wiki/License)
