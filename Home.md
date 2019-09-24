@@ -12,13 +12,13 @@ Watch a [video](http://www.youtube.com/watch?v=4U-Nxem7WMg) introducing Transcel
 
 ## Contents
 
-* [Why Use Transcelerator?](/paratext/transcelerator/wiki/Why%20Use%20Transcelerator)
-* [How it Works](/paratext/transcelerator/wiki/How%20it%20Works)
-* [Getting Started](/paratext/transcelerator/wiki/Getting%20Started)
-* [Feature Summary](/paratext/transcelerator/wiki/Features)
-* [Requirements](/paratext/transcelerator/wiki/Requirements)
-* [Status & Feedback](/paratext/transcelerator/wiki/Status & Feedback)
-* [Acknowledgements](/paratext/transcelerator/wiki/Acknowledgements)
-* [Objections & Caveats](/paratext/transcelerator/wiki/Objections & Caveats)
-* [Contribute](/paratext/transcelerator/wiki/Contribute)
-* [License](/paratext/transcelerator/wiki/License)
+* [Why Use Transcelerator?](Why%20Use%20Transcelerator)
+* [How it Works](How%20it%20Works)
+* [Getting Started](Getting%20Started)
+* [Feature Summary](Features)
+* [Requirements](Requirements)
+* [Status & Feedback](Status & Feedback)
+* [Acknowledgements](Acknowledgements)
+* [Objections & Caveats](Objections & Caveats)
+* [Contribute](Contribute)
+* [License](License)
