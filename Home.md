@@ -8,7 +8,7 @@ Transcelerator is a [Paratext plugin](https://paratext.org/download/download-par
 
 Watch a [video](http://www.youtube.com/watch?v=4U-Nxem7WMg) introducing Transcelerator and explaining a few of its key features.
 
-Full [Help system is here](https://raw.githack.com/sillsdev/Transcelerator/paratext-64bit/Docs/Help%20Topics/Home.htm). (This content will be installed with Transcelerator and available via the Help menu so users will have access to it when off-line.)
+Full [Help system is here](https://raw.githack.com/sillsdev/Transcelerator/master/Docs/Help%20Topics/Home.htm). (This content will be installed with Transcelerator and available via the Help menu so users will have access to it when off-line.)
 
 ![Transcelerator Screenshot - Spanish](https://github.com/sillsdev/Transcelerator/wiki/TXL%20Screenshot.png)
 
